@@ -53,6 +53,7 @@ platform :ios do
     
     match(
       type: "appstore",
+      git_branch: "loop-testflight-certificate-renewal",
       git_basic_authorization: Base64.strict_encode64("#{GITHUB_REPOSITORY_OWNER}:#{GH_PAT}"),
       app_identifier: [
         "com.#{TEAMID}.loopkit.Loop", 
@@ -212,6 +213,7 @@ platform :ios do
     
     match(
       type: "appstore",
+      git_branch: "loop-testflight-certificate-renewal",
       force: false,
       verbose: true,
       git_basic_authorization: Base64.strict_encode64("#{GITHUB_REPOSITORY_OWNER}:#{GH_PAT}"),
